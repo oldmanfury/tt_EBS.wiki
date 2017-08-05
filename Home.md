@@ -11,3 +11,9 @@ I then inserted a stackable female arduino-style pin-header through the panel an
 ![OLED mounting 2](https://github.com/oldmanfury/tt_EBS/blob/master/IMAG0875.jpg)
 
 I still need to epoxy the socket down - the OLED is a little loose.  If you have a metal panel - drill the holes too large , solder in the OLED, and fill the holes with epoxy.  And good luck - I recommend buying a few of these things in case you screw one up (I did).
+
+The pins I used are numbers 1,3,5,6
+
+![pinout](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated.png)
+
+That's about it.
