@@ -2,7 +2,7 @@ Welcome to the tt_EBS wiki!
 
 Thanks to Steven Noreyko for finding the OLED, teaching me about piping in linux, and for dogging endless issues to get this oled thing working.
 
-As far as mounting it - the oscillosaurus panel I used is a PCB.  I drilled four holes for a 0.1" header and counterbored them to remove any copper. On the backside I dremel tooled off the copper - don't want it shorting out.  I removed the pin header from the OLED (pain in the ass - clip it apart then take a pin at a time).
+As far as mounting it - the [oscillosaurus panel](http://modularaddict.com/oscillosaurus-terminaltedium-panel) I used is a PCB.  I drilled four holes for a 0.1" header and counterbored them to remove any copper. On the backside I dremel tooled off the copper - don't want it shorting out.  I removed the pin header from the OLED (pain in the ass - clip it apart then take a pin at a time).
 
 ![OLED mounting](https://github.com/oldmanfury/tt_EBS/blob/master/IMAG0873.jpg)
 
